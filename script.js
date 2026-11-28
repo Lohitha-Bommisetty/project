@@ -1,14 +1,14 @@
 /* ==========================================================================
-   AuthFlow — Client-Side Validation, Password Toggle & localStorage Auth
+   RBS TEAM — Client-Side Validation, Password Toggle & localStorage Auth
    ========================================================================== */
 
 (function () {
   "use strict";
 
   // Storage keys used in browser localStorage / sessionStorage
-  const USERS_KEY = "authflow_users";
-  const SESSION_KEY = "authflow_active_session";
-  const REMEMBER_KEY = "authflow_remembered_identifier";
+  const USERS_KEY = "rbs_team_users";
+  const SESSION_KEY = "rbs_team_active_session";
+  const REMEMBER_KEY = "rbs_team_remembered_identifier";
 
   /* ------------------------------------------------------------------------
      1. Storage Helper Functions
