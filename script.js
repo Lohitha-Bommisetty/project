@@ -1,14 +1,14 @@
 /* ==========================================================================
-   RBS TEAM — Client-Side Validation, Password Toggle & localStorage Auth
+   TEAM — Client-Side Validation, Password Toggle & localStorage Auth
    ========================================================================== */
 
 (function () {
   "use strict";
 
   // Storage keys used in browser localStorage / sessionStorage
-  const USERS_KEY = "rbs_team_users";
-  const SESSION_KEY = "rbs_team_active_session";
-  const REMEMBER_KEY = "rbs_team_remembered_identifier";
+  const USERS_KEY = "team_users";
+  const SESSION_KEY = "team_active_session";
+  const REMEMBER_KEY = "team_remembered_identifier";
 
   /* ------------------------------------------------------------------------
      1. Storage Helper Functions

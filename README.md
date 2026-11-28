@@ -1,4 +1,4 @@
-# RBS TEAM — Sign Up & Login Web Application
+# TEAM — Sign Up & Login Web Application
 
 A modern, responsive authentication portal built with **HTML5**, **CSS3**, and **vanilla JavaScript**. It demonstrates client-side form validation, password visibility toggles, session handling, and browser-based demo persistence using `localStorage` and `sessionStorage`.
 
@@ -49,9 +49,9 @@ project/
 
 All demo data is stored locally in your browser via `script.js`:
 
-- `rbs_team_users` (`localStorage`) — Array of registered demo user objects.
-- `rbs_team_active_session` (`localStorage` or `sessionStorage`) — Currently signed-in user session.
-- `rbs_team_remembered_identifier` (`localStorage`) — Saved email identifier when **Remember Me** is enabled.
+- `team_users` (`localStorage`) — Array of registered demo user objects.
+- `team_active_session` (`localStorage` or `sessionStorage`) — Currently signed-in user session.
+- `team_remembered_identifier` (`localStorage`) — Saved email identifier when **Remember Me** is enabled.
 
 > **Note:** This is a frontend-only educational/demo project. Passwords are stored in browser `localStorage` without a backend server or cryptographic hashing, so it should not be used with real sensitive credentials in production.
 
